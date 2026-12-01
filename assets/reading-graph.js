@@ -465,11 +465,10 @@
                            createSim: createSim, mass: mass, appRadius: appRadius,
                            summaryHTML: summaryHTML };
     } else if (typeof window !== "undefined") {
-        // The data lives in the notes repo itself, refreshed by the notes
-        // app on every push — this page always shows whatever was last
-        // pushed there, with nothing to re-commit here.
-        var SOURCE = "https://raw.githubusercontent.com/narutatsuri/"
-            + "paper-notes/main/reading-graph.json";
+        // The notes live in this repository, under paper-notes/, and the notes
+        // app refreshes reading-graph.json there on every push — so the page
+        // always shows whatever was last pushed, served from this site.
+        var SOURCE = "paper-notes/reading-graph.json";
         document.addEventListener("DOMContentLoaded", function () {
             var mount = document.getElementById("reading-graph");
             if (!mount) return;
