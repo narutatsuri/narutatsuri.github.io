@@ -3,6 +3,7 @@ id: alignment-reward-seeker
 title: Training a Misaligned Reward Seeker
 venue: alignment.anthropic.com
 read: 2026-09-10
+added: 2026-09-10T10:47:43.000-04:00
 verdict: solid
 project: Chunky RL
 url: https://alignment.anthropic.com/2026/reward-seeker/

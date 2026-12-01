@@ -5,6 +5,7 @@ authors: Mikel Artetxe; Gorka Labaka; Eneko Agirre
 year: 2016
 venue: EMNLP 2016
 read: 2025-08-31
+added: 2026-08-10T23:18:35.000-04:00
 tags: cross-lingual alignment, linear transformation, orthogonal transformation
 cited: 396
 archaic: true

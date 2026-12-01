@@ -5,6 +5,7 @@ authors: Xing Chao; Dong Wang; Chao Liu; Yiye Lin
 year: 2015
 venue: NAACL 2015
 read: 2025-08-31
+added: 2026-08-10T23:18:35.000-04:00
 tags: Cross-lingual alignment, linear transformation, orthogonal transformation
 cited: 419
 archaic: true

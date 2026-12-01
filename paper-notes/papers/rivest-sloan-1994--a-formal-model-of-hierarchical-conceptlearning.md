@@ -5,6 +5,7 @@ authors: Ronald L. Rivest; Robert H. Sloan
 year: 1994
 venue: Information and Computation
 read: 2025-08-31
+added: 2026-08-10T23:18:35.000-04:00
 cited: 39
 ---
 
