@@ -78,22 +78,13 @@
                         <a href="https://x.com/narutatsuri" target="_blank">Twitter</a> ·
                         <a href="mailto:nr3764@princeton.edu">Email</a>
                     </p>
-                    <!-- <p class="contact mt-1 pb-2">
-                        Prospective collaborators:
-                        <button type="button" class="collab-toggle" onclick="toggleCollab()" aria-expanded="false"
-                            aria-controls="collab-content">Click here</button> for information.
-                    </p>
-                    <div id="collab-content" class="collab-content">
-                        <p>Thanks for your interest! I'm always happy to chat and to work with new people.</p>
-                        <p><strong>For collaborators:</strong> Email me about any research topics or ideas you'd like
-                            to explore together.</p>
-                        <p><strong>For Princeton undergraduate/master's students:</strong> If you're at Princeton and
-                            interested in research opportunities, email me your CV and a brief description of your
-                            research interests.<p>
-                        <p><strong>For non-Princeton students:</strong> Same. My bandwidth is limited, but I'm still
-                            happy to chat! Arranging compute is difficult, so remote collaboration
-                            works best if you already have the compute your project needs.</p>
-                    </div> -->
+                    <div class="collab-content show">
+                        <p class="mb-0"><strong>For undergraduate/masters/etc. students interested in working
+                                together:</strong> Thanks for your interest! I've been getting a lot of emails from
+                            students looking for research mentorship in safety/alignment. For collaborations in
+                            Spring 2027, please fill out <a href="https://forms.gle/7mcScrPb497YM6Wy9" class="link"
+                                target="_blank">this form</a> by January 5th.</p>
+                    </div>
                 </div>
                 <div>
                     <div class="papers-header">
@@ -241,13 +232,6 @@
             document.querySelectorAll('.papers-toggle-btn').forEach(function (btn) {
                 btn.classList.toggle('active', btn.dataset.view === view);
             });
-        }
-
-        function toggleCollab() {
-            const content = document.getElementById('collab-content');
-            const toggle = document.querySelector('.collab-toggle');
-            const shown = content.classList.toggle('show');
-            if (toggle) toggle.setAttribute('aria-expanded', shown);
         }
 
         showPapers('selected');
