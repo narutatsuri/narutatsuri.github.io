@@ -1,189 +1,360 @@
-:root {
-  --site-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --site-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+/* =========================
+   Reset / Base
+   ========================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 body {
-  font-family: var(--site-font);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  color: #333;
 }
 
-code,
-kbd,
-pre,
-samp {
-  font-family: var(--site-font-mono);
-}
-
-.about {
-  margin-top: 0pt;
-  text-align: justify;
-}
-
-.aligned-text {
-  text-align: justify;
-}
-
-.subheaders {
-  font-size: 1rem;
-  font-weight: bold;
-  margin-top: 10pt;
-}
-
-.papers-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-}
-
-.papers-toggle {
-  display: inline-flex;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  overflow: hidden;
-}
-
-.papers-toggle-btn {
-  background: none;
-  border: none;
-  cursor: pointer;
-  font-size: 10pt;
-  padding: 3px 10px;
-  color: #555;
-  transition: background-color 0.2s, color 0.2s;
-}
-
-.papers-toggle-btn + .papers-toggle-btn {
-  border-left: 1px solid #ccc;
-}
-
-.papers-toggle-btn:hover {
-  background-color: #f0f0f0;
-}
-
-.papers-toggle-btn.active {
-  background-color: #222222;
-  color: #ffffff;
-}
-
-.navbar-brand {
-  margin-right: 30pt;
-}
-
-.nav-item {
-  margin-right: 0pt;
-}
-
-.about a,
-.link {
-  color: #007bff;
+a {
+  color: #0f766e;
   text-decoration: none;
 }
 
-.paper {
-  margin-top: 0pt;
-  margin-bottom: 10pt;
-  border-left: 1px solid #ddd;
-}
-
+a:focus,
 a:hover {
+  color: #134e4a;
   text-decoration: none;
-  transition-duration: 0.3s;
-  transition-timing-function: linear;
 }
 
-.tagsep {
-  padding: 4px;
+strong {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 15px;
 }
 
-.tag {
-  padding-right: 2px;
+img {
+  max-width: 100%;
+  height: auto;
 }
 
-.conf {
-  display: inline-block;
-  padding-bottom: 4px;
+/* =========================
+   Layout
+   ========================= */
+.layout {
+  display: flex;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 64px;
+  padding: 0 20px;
 }
 
-.thisauthor {
-  color: #000000;
-  text-decoration: underline;
-  font-weight: bold;
+/* =========================
+   Sidebar
+   ========================= */
+.sidebar {
+  flex: 0 0 240px;
+  padding: 80px 0 40px;
 }
 
-details {
-  border: 1px solid #aaa;
-  padding: 0 0 0;
-  margin-top: 5pt;
-  margin-bottom: 5pt;
-  border-radius: 4px;
+.sidebar__inner {
+  position: sticky;
+  top: 40px;
 }
 
-summary::-webkit-details-marker {
+.sidebar__photo {
+  width: 160px;
+  border-radius: 6px;
+}
+
+.sidebar__name {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 24px;
+  font-weight: normal;
+  margin: 16px 0 4px;
+}
+
+.sidebar__email {
+  font-size: 13px;
+  color: #777;
+  margin: 0 0 12px;
+}
+
+.sidebar__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin-bottom: 24px;
+  font-size: 13px;
+}
+
+.sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  margin-top: 8px;
+  border-top: 1px solid #eee;
+  padding-top: 16px;
+}
+
+.sidebar__nav-link {
+  display: block;
+  padding: 5px 0;
+  color: #777;
+  font-size: 15px;
+  transition: color 0.15s;
+}
+
+.sidebar__nav-link:hover {
+  color: #333;
+}
+
+.sidebar__nav-link--active {
+  color: #0f766e;
+  font-weight: 700;
+}
+
+/* =========================
+   Content
+   ========================= */
+.content {
+  flex: 1;
+  min-width: 0;
+  padding: 40px 0;
+}
+
+/* =========================
+   Faculty Job Market
+   ========================= */
+.job-market {
+  margin: 20px 0 0;
+  padding: 16px 20px;
+  border: 1px solid #cfe5e2;
+  border-radius: 6px;
+  background: #f3faf9;
+  text-align: center;
+}
+
+.job-market__title {
+  margin: 0;
+  color: #0f766e;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.job-market p {
+  margin: 6px 0 0;
+  color: #555;
+}
+
+/* =========================
+   Sections
+   ========================= */
+.section {
+  padding: 20px 0;
+}
+
+.section__title {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 22px;
+  font-weight: normal;
+  margin: 0 0 0.5em;
+}
+
+/* =========================
+   Paper Toggle
+   ========================= */
+.paper-toggle {
+  display: flex;
+  align-items: baseline;
+  gap: 0;
+}
+
+.paper-toggle__btn {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 22px;
+  font-weight: normal;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #999;
+  cursor: pointer;
+}
+
+.paper-toggle__btn:hover {
+  color: #333;
+}
+
+.paper-toggle__btn--active {
+  color: #333;
+}
+
+.paper-toggle__sep {
+  margin: 0 8px;
+  color: #999;
+  font-size: 22px;
+}
+
+#publications.show-selected .paper:not(.paper--selected) {
   display: none;
 }
 
-/* 2) Remove the marker in Firefox/modern browsers */
-summary::marker {
-  content: none;
+/* =========================
+   Publications
+   ========================= */
+.paper {
+  padding: 16px 0;
 }
 
-/* 3) Also disable any list styling or native appearance */
-summary {
-  /* summary is by default list-item; kill that list‐marker entirely */
+.paper__title strong {
+  font-size: 15px;
+}
+
+.paper__authors {
+  margin-top: 4px;
+}
+
+.paper__venue {
+  margin-top: 2px;
+}
+
+.paper__links {
+  margin-top: 4px;
+}
+
+.paper__description {
+  margin-top: 8px;
+}
+
+/* =========================
+   Info List (Teaching & Service)
+   ========================= */
+.info-list {
+  margin: 0;
+}
+
+.info-list dt {
+  font-weight: 700;
+  color: #333;
+  margin-top: 10px;
+}
+
+.info-list dt:first-child {
+  margin-top: 0;
+}
+
+.info-list dd {
+  margin: 2px 0 0 16px;
+  color: #555;
+}
+
+/* =========================
+   Talks
+   ========================= */
+.talk {
+  padding: 12px 0;
+  margin-top: 16px;
+}
+
+.talk:first-of-type {
+  margin-top: 0;
+}
+
+.talk__topic {
+  font-size: 16px;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+.talk__events {
   list-style: none;
-  display: block;           /* also works to eliminate native marker */
-  
-  position: relative;
-  cursor: pointer;
-  padding-left: 28px;
-  margin-left: 3px;           /* in case you had shifted it before */
-}
-
-/* 4) Now place your custom arrow */
-summary:before {
-  content: "\25B6";          /* ▶ */
-  position: absolute;
-  left: 0;
-  top: 0.1em;                /* tweak to vertically center */
-  transition: transform 0.2s ease-in-out;
-}
-
-/* 5) Rotate it when open */
-details[open] summary:before {
-  transform: rotate(90deg);
-}
-
-
-
-.content {
-  margin-left: 5pt;
-  margin-top: 10pt;
-}
-
-.collab-toggle {
-  background: none;
-  border: none;
+  margin: 0;
   padding: 0;
-  font: inherit;
-  color: #007bff;
-  cursor: pointer;
-  text-decoration: underline;
+}
+
+.talk__events li {
+  margin-top: 4px;
+  color: #555;
+  font-size: 15px;
+}
+
+/* =========================
+   Footer
+   ========================= */
+.footer {
+  padding: 20px 0;
+  text-align: right;
+  font-size: small;
+}
+
+/* =========================
+   Responsive
+   ========================= */
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+    gap: 0;
+    padding: 0 16px;
+  }
+
+  .sidebar {
+    flex: 0 0 auto;
+    padding: 24px 0 0;
+    text-align: center;
+  }
+
+  .sidebar__inner {
+    position: static;
+  }
+
+  .sidebar__photo {
+    width: 150px;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .sidebar__name {
+    text-align: center;
+  }
+
+  .sidebar__email {
+    text-align: center;
+  }
+
+  .sidebar__links {
+    justify-content: center;
+  }
+
+  .sidebar__nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    justify-content: center;
+  }
+
+  .content {
+    padding: 16px 0 24px;
+  }
+}
+
+/* =========================
+   Awards
+   ========================= */
+.oral,
+.spotlight,
+.award {
+  font-weight: 700;
 }
 
 .oral {
   color: #cc0000;
-  font-weight: bold;
 }
 
 .spotlight {
   color: #d97706;
-  font-weight: bold;
 }
 
 .award {
   color: #c9971a;
-  font-weight: bold;
 }
 
 .award-icon {
@@ -192,20 +363,11 @@ details[open] summary:before {
   vertical-align: -0.15em;
 }
 
-.collab-content {
-  display: none;
-  margin-top: 10px;
-  padding: 16px;
-  background-color: #f9f9f9;
-  border-radius: 6px;
-  border-left: 3px solid #222222;
-  line-height: 1.6;
+#research ul {
+  margin: 0;
+  padding-left: 20px;
 }
 
-.collab-content.show {
-  display: block;
-}
-
-.collab-content p + p {
-  margin-top: 10px;
+#research li {
+  margin-top: 6px;
 }

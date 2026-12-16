@@ -1,241 +1,229 @@
-<!doctype html>
-<html lang="en">
-
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<!-- Design after yudasong.github.io, based on github.com/jonbarron/jonbarron_website -->
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="theme-color" content="#222222">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://narutatsuri.github.io/">
-    <meta property="og:title" content="Narutatsu Ri">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Narutatsu Ri">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/stylesheet.css">
-    <title>Narutatsu Ri</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://narutatsuri.github.io/">
+  <meta property="og:title" content="Narutatsu Ri">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Narutatsu Ri">
+  <title>Narutatsu Ri</title>
+  <link rel="stylesheet" href="assets/stylesheet.css?v=2">
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <div class="container">
-            <div class="col-lg-8 mx-auto d-flex flex-wrap align-items-center justify-content-between">
-                <a class="navbar-brand" href="index.html">Narutatsu Ri</a>
-                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarContent"
-                    aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarContent">
-                    <ul class="navbar-nav ml-auto">
-                        <li class="nav-item active">
-                            <a class="nav-link" href="index.html" aria-current="page">About</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="misc.html">Misc.</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </nav>
-    <div class="container pt-5">
-        <div class="row justify-content-center">
-            <div class="col-lg-8">
-                <div class="about">
-                    <p>
-                        I am a second-year PhD student at Princeton advised by Prof.
-                        <a href="https://www.cs.princeton.edu/~arora/" class="link">Sanjeev Arora</a>; I also work closely with Profs.
-                        <a href="https://www.peterhenderson.co/" class="link">Peter Henderson</a> and <a href="https://goldblum.github.io/" class="link">Micah Goldblum</a> (Columbia).
-                        I'm gratefully supported by the <a
-                            href="https://gradschool.princeton.edu/financial-support/fellowships/princeton-fellowships/gordon-wu-fellowship"
-                            class="link">Gordon Wu Fellowship</a> and the <a
-                            href="https://www.recruit-foundation.org/student/li/" class="link">Ezoe
-                            Memorial Recruit Foundation</a>. 
-                    </p>
-                    <p>
-                        I previously finished my B.S./M.S. at Columbia, where I was part of the <a
-                            href="https://www.engineering.columbia.edu/academics/programs/undergraduate-programs/egleston-scholars-program/class-2024-egleston-scholars"
-                            class="link">Egleston Scholars
-                            Program</a> and worked with Profs. <a href="http://www.cs.columbia.edu/~kathy/" class="link">Kathleen
-                            McKeown</a>, <a href="https://www.cs.columbia.edu/~djhsu/" class="link">Daniel Hsu</a>, and <a
-                            href="https://www.cs.columbia.edu/~verma/" class="link">Nakul Verma</a>.
-                    </p>
-                    <p>
-                        <strong>Research Interests:</strong> I'm broadly interested in AI safety
-                        (e.g., developing a scientific understanding of failure modes in current frontier models) and 
-                        misalignment (e.g., understanding and mitigating reward/goal misgeneralization). 
-                        Please feel free to reach out; I'm always happy to chat about research!
-                    </p>
-                    <p>
-                        <a href="data/curriculum_vitae.pdf" class="link" target="_blank">Link to CV.</a>
-                    </p>
-                </div>
-                <div>
-                    <div class="subheaders">Contact</div>
-                    <p class="contact pt-2 pb-0 mb-0">
-                        <a href="https://scholar.google.com/citations?user=o9t5qYEAAAAJ&hl=en" target="_blank">Google
-                            Scholar</a> ·
-                        <a href="https://github.com/narutatsuri" target="_blank">GitHub</a> ·
-                        <a href="https://x.com/narutatsuri" target="_blank">Twitter</a> ·
-                        <a href="mailto:nr3764@princeton.edu">Email</a>
-                    </p>
-                    <div class="collab-content show">
-                        <p class="mb-0"><strong>For undergraduate/masters/etc. students interested in working
-                                together:</strong> Thanks for your interest! I've been getting a lot of emails from
-                            students looking for research mentorship in safety/alignment. For collaborations in
-                            Spring 2027, please fill out <a href="https://forms.gle/7mcScrPb497YM6Wy9" class="link"
-                                target="_blank">this form</a> by January 5th.</p>
-                    </div>
-                </div>
-                <div>
-                    <div class="papers-header">
-                        <div class="subheaders">Papers</div>
-                        <div class="papers-toggle" role="tablist">
-                            <button type="button" class="papers-toggle-btn active" data-view="selected"
-                                onclick="showPapers('selected')">Representative</button>
-                            <button type="button" class="papers-toggle-btn" data-view="full"
-                                onclick="showPapers('full')">Full</button>
-                        </div>
-                    </div>
+  <main class="layout">
 
-                    <div class="py-2" id="papers-list">
-                        <p class="paper my-2 pl-2" data-selected="true">
-                            <a class="tag" href="https://arxiv.org/abs/2606.25013" target="_blank">
-                                Do Thinking Tokens Help with Safety?
-                            </a>
-                            <span class="tagsep"></span><br>
-                            <span class="thisauthor">Narutatsu Ri</span>, Abhishek Panigrahi, Sanjeev Arora
-                            <br>
-                            <span class="conf">NeurIPS 2026 (<span class="spotlight">Spotlight</span>); ICML 2026 AI4GOOD Workshop (<span class="award"><img src="assets/images/trophy.png" alt="trophy" class="award-icon"> Best Paper Award</span>, <span class="oral">Oral</span>)</span>
-                        </p>
-                        <p class="paper my-2 pl-2" data-selected="false">
-                            <span class="tag">
-                                Measuring the Limits of Continual Learning for LLMs
-                            </span>
-                            <span class="tagsep"></span><br>
-                            Nimit Kalra*, <span class="thisauthor">Narutatsu Ri</span>*, Zerzar Bukhari, Ang Li, Sanae
-                            Lotfi, Liam Fowl, Micah Goldblum
-                            <br>
-                            <span class="conf">ICML 2026 CompLearn Workshop</span>
-                        </p>
-                        <p class="paper my-2 pl-2" data-selected="false">
-                            <a class="tag" href="https://arxiv.org/html/2607.05184v1" target="_blank">
-                                Rethinking On-Policy Self-Distillation for Thinking Models
-                            </a>
-                            <span class="tagsep"></span><br>
-                            Simran Kaur, <span class="thisauthor">Narutatsu Ri</span>, Yinghui He, Liam Fowl, Sanjeev
-                            Arora
-                            <br>
-                            <span class="conf">NeurIPS 2026; ICML 2026 FoGen Workshop</span>
-                        </p>
-                        <p class="paper my-2 pl-2" data-selected="false">
-                            <a class="tag" href="https://arxiv.org/pdf/2604.12002" target="_blank">
-                                Self-Distillation Zero: Self-Revision Turns Binary Rewards into Dense Supervision
-                            </a>
-                            <span class="tagsep"></span><br>
-                            Yinghui He, Simran Kaur, Adithya Bhaskar, Yongjin Yang, Jiarui Liu, <span
-                                class="thisauthor">Narutatsu Ri</span>, Liam Fowl, Abhishek Panigrahi, Danqi Chen,
-                            Sanjeev Arora
-                            <br>
-                            <span class="conf">ICML 2026 RLxF Workshop (<span class="oral">Oral</span>)</span>
-                        </p>
-                        <p class="paper my-2 pl-2" data-selected="false">
-                            <a class="tag" href="https://arxiv.org/pdf/2506.15925" target="_blank">
-                                Reranking-based Generation for Unbiased Perspective Summarization
-                            </a>
-                            <span class="tagsep"></span><br>
-                            <span class="thisauthor">Narutatsu Ri</span>, Nicholas Deas, Kathleen McKeown
-                            <br>
-                            <span class="conf">ACL 2025 (Findings)</span>
-                        </p>
-                        <p class="paper my-2 pl-2" data-selected="true">
-                            <a class="tag" href="https://arxiv.org/pdf/2502.04322" target="_blank">
-                                Speak Easy: Eliciting Harmful Instructions from LLMs with Simple Interactions
-                            </a>
-                            <span class="tagsep"></span><br>
-                            Yik Siu Chan*, <span class="thisauthor">Narutatsu Ri</span>*, Yuxin Xiao*, Marzyeh Ghassemi
-                            <br>
-                            <span class="conf">ICML 2025</span>
-                        </p>
-                        <p class="paper my-2 pl-2" data-selected="false">
-                            <a class="tag" href="https://arxiv.org/pdf/2409.07072" target="_blank">
-                                Latent Space Interpretation for Stylistic Analysis and Explainable Authorship
-                                Attribution
-                            </a>
-                            <span class="tagsep"></span><br>
-                            Milad Alshomary, <span class="thisauthor">Narutatsu Ri</span>, Marianna Apidianaki, Ajay
-                            Patel,
-                            Smaranda Muresan, Kathleen McKeown
-                            <br>
-                            <span class="conf">COLING 2025</span>
-                        </p>
-                        <p class="paper my-2 pl-2" data-selected="true">
-                            <a class="tag" href="https://arxiv.org/pdf/2307.08678" target="_blank">
-                                Do Models Explain Themselves? Counterfactual Simulatability of Natural Language
-                                Explanations
-                            </a>
-                            <span class="tagsep"></span><br>
-                            Yanda Chen, Ruiqi Zhong, <span class="thisauthor">Narutatsu Ri</span>, Chen Zhao, He He,
-                            Jacob Steinhardt,
-                            Zhou Yu, Kathleen McKeown
-                            <br>
-                            <span class="conf">ICML 2024 (<span class="spotlight">Spotlight</span>)</span>
-                        </p>
-                        <p class="paper my-2 pl-2" data-selected="false">
-                            <a class="tag" href="https://arxiv.org/pdf/2305.12586" target="_blank">
-                                Enhancing Few-shot Text-to-SQL Capabilities of Large Language Models: A Study on Prompt
-                                Design
-                                Strategies
-                            </a>
-                            <span class="tagsep"></span><br>
-                            Linyong Nan, Yilun Zhao, Weijin Zou, <span class="thisauthor">Narutatsu Ri</span>, Jaesung
-                            Tae, Ellen
-                            Zhang, Arman Cohan, Dragomir Radev
-                            <br>
-                            <span class="conf">EMNLP 2023 (Findings)</span>
-                        </p>
-                        <p class="paper my-2 pl-2" data-selected="false">
-                            <a class="tag" href="https://openreview.net/pdf?id=YZM9g0Mi9a" target="_blank">
-                                The Effect of Model Capacity on the Emergence of In-Context Learning in Transformers
-                            </a>
-                            <span class="tagsep"></span><br>
-                            Berkan Ottlik*, <span class="thisauthor">Narutatsu Ri</span>*, Daniel Hsu, Clayton Sanford
-                            <br>
-                            <span class="conf">ICLR 2024 (ME-FoMo Workshop)</span>
-                        </p>
-                        <p class="paper my-2 pl-2" data-selected="false">
-                            <a class="tag" href="https://arxiv.org/pdf/2306.08221" target="_blank">
-                                Contrastive Loss is All You Need to Recover Analogies as Parallel Lines
-                            </a>
-                            <span class="tagsep"></span><br>
-                            <span class="thisauthor">Narutatsu Ri</span>, Fei-Tzin Lee, Nakul Verma
-                            <br>
-                            <span class="conf">ACL 2023 (RepL4NLP Workshop)</span>
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <aside class="sidebar">
+      <div class="sidebar__inner">
+        <img class="sidebar__photo" id="photo" src="images/profile/coca-cola.jpg" width="160" height="143" alt="Photo of Narutatsu Ri">
+        <script>
+          // Show a random photo on each visit.
+          var photos = ['coca-cola', 'conference', 'monument-valley'];
+          document.getElementById('photo').src = 'images/profile/' + photos[Math.floor(Math.random() * photos.length)] + '.jpg';
+        </script>
+        <h1 class="sidebar__name">Narutatsu Ri</h1>
+        <p class="sidebar__email">nr3764 at princeton dot edu</p>
+        <nav class="sidebar__links">
+          <a href="https://scholar.google.com/citations?user=o9t5qYEAAAAJ&hl=en">Google Scholar</a>
+          <a href="data/curriculum_vitae.pdf">CV</a>
+          <a href="https://github.com/narutatsuri">GitHub</a>
+          <a href="https://x.com/narutatsuri">Twitter</a>
+        </nav>
+        <nav class="sidebar__nav">
+          <a href="#research" class="sidebar__nav-link">Research</a>
+          <a href="#publications" class="sidebar__nav-link">Publications</a>
+          <a href="#talks" class="sidebar__nav-link">Talks</a>
+          <a href="#teaching" class="sidebar__nav-link">Teaching</a>
+          <a href="#misc" class="sidebar__nav-link">Miscellaneous</a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="content">
+
+      <section class="section" id="about">
+        <p>I am a PhD student in <a href="https://www.cs.princeton.edu/">Computer Science</a> at Princeton University, where I am advised by <a href="https://www.cs.princeton.edu/~arora/">Sanjeev Arora</a>; I also work closely with <a href="https://www.peterhenderson.co/">Peter Henderson</a> and <a href="https://goldblum.github.io/">Micah Goldblum</a>. I am supported by the <a href="https://gradschool.princeton.edu/financial-support/fellowships/princeton-fellowships/gordon-wu-fellowship">Gordon Wu Fellowship</a> and the <a href="https://www.recruit-foundation.org/student/li/">Ezoe Memorial Recruit Foundation</a>.</p>
+        <p>Previously, I completed my B.S./M.S. at Columbia University, where I was part of the <a href="https://www.engineering.columbia.edu/academics/programs/undergraduate-programs/egleston-scholars-program/class-2024-egleston-scholars">Egleston Scholars Program</a> and worked with <a href="http://www.cs.columbia.edu/~kathy/">Kathleen McKeown</a>, <a href="https://www.cs.columbia.edu/~djhsu/">Daniel Hsu</a>, and <a href="https://www.cs.columbia.edu/~verma/">Nakul Verma</a>.</p>
+        <aside class="job-market" aria-labelledby="students-title">
+          <h2 class="job-market__title" id="students-title">For students interested in working together</h2>
+          <p>I've been getting a lot of emails from students looking for research mentorship in safety/alignment. For collaborations in Spring 2027, please fill out <a href="https://forms.gle/7mcScrPb497YM6Wy9">this form</a> by January 5th!</p>
+        </aside>
+      </section>
+
+      <section class="section" id="research">
+        <h2 class="section__title">Research</h2>
+        <p>I am interested in the science of AI safety and alignment, specifically:</p>
+        <ul>
+          <li><strong>(Mis)generalization:</strong> Understanding how popular training paradigms (particularly RL and reward design) unintentionally induce misalignment in agentic systems, and why alignment often fails to generalize to new settings (e.g., different architectures or agent swarms).</li>
+          <li><strong>Interpretability:</strong> Mitigating unsafe behavior through a better understanding of model internals with an emphasis on open-weight models.</li>
+        </ul>
+      </section>
+
+    <section class="section show-selected" id="publications">
+      <h2 class="section__title paper-toggle">
+        <button class="paper-toggle__btn paper-toggle__btn--active" onclick="showSelected()">Selected Papers</button>
+        <span class="paper-toggle__sep">/</span>
+        <button class="paper-toggle__btn" onclick="showAll()">Show All</button>
+      </h2>
+
+      <article class="paper paper--selected">
+        <a class="paper__title" href="https://arxiv.org/abs/2606.25013"><strong>Do Thinking Tokens Help with Safety?</strong></a>
+        <div class="paper__authors"><strong>Narutatsu Ri</strong>, Abhishek Panigrahi, Sanjeev Arora</div>
+        <div class="paper__venue">NeurIPS 2026 (<span class="spotlight">Spotlight</span>); ICML 2026 AI4GOOD Workshop (<span class="award"><img src="assets/images/trophy.png" alt="trophy" class="award-icon"> Best Paper Award</span>, <span class="oral">Oral</span>)</div>
+      </article>
+
+      <article class="paper">
+        <span class="paper__title"><strong>Measuring the Limits of Continual Learning for LLMs</strong></span>
+        <div class="paper__authors">Nimit Kalra*, <strong>Narutatsu Ri</strong>*, Zerzar Bukhari, Ang Li, Sanae Lotfi, Liam Fowl, Micah Goldblum</div>
+        <div class="paper__venue">ICML 2026 CompLearn Workshop</div>
+      </article>
+
+      <article class="paper">
+        <a class="paper__title" href="https://arxiv.org/html/2607.05184v1"><strong>Rethinking On-Policy Self-Distillation for Thinking Models</strong></a>
+        <div class="paper__authors">Simran Kaur, <strong>Narutatsu Ri</strong>, Yinghui He, Liam Fowl, Sanjeev Arora</div>
+        <div class="paper__venue">NeurIPS 2026</div>
+      </article>
+
+      <article class="paper">
+        <a class="paper__title" href="https://arxiv.org/abs/2606.06468"><strong>Goedel-Architect: Streamlining Formal Theorem Proving with Blueprint Generation and Refinement</strong></a>
+        <div class="paper__authors">Jui-Hui Chung, Ziyang Cai, Zihao Li, Qishuo Yin, Rohit Agarwal, Simon Park, Rodrigo Porto, <strong>Narutatsu Ri</strong>, Ziran Yang, Shange Tang, Xingyu Dang, Hongzhou Lin, Mengdi Wang, Danqi Chen, Chi Jin, Liam Fowl, Sanjeev Arora</div>
+        <div class="paper__venue">arXiv preprint 2026</div>
+      </article>
+
+      <article class="paper">
+        <a class="paper__title" href="https://arxiv.org/pdf/2604.12002"><strong>Self-Distillation Zero: Self-Revision Turns Binary Rewards into Dense Supervision</strong></a>
+        <div class="paper__authors">Yinghui He, Simran Kaur, Adithya Bhaskar, Yongjin Yang, Jiarui Liu, <strong>Narutatsu Ri</strong>, Liam Fowl, Abhishek Panigrahi, Danqi Chen, Sanjeev Arora</div>
+        <div class="paper__venue">ICML 2026 RLxF Workshop (<span class="oral">Oral</span>)</div>
+      </article>
+
+      <article class="paper">
+        <a class="paper__title" href="https://arxiv.org/pdf/2506.15925"><strong>Reranking-based Generation for Unbiased Perspective Summarization</strong></a>
+        <div class="paper__authors"><strong>Narutatsu Ri</strong>, Nicholas Deas, Kathleen McKeown</div>
+        <div class="paper__venue">ACL 2025 (Findings)</div>
+      </article>
+
+      <article class="paper paper--selected">
+        <a class="paper__title" href="https://arxiv.org/pdf/2502.04322"><strong>Speak Easy: Eliciting Harmful Instructions from LLMs with Simple Interactions</strong></a>
+        <div class="paper__authors">Yik Siu Chan*, <strong>Narutatsu Ri</strong>*, Yuxin Xiao*, Marzyeh Ghassemi</div>
+        <div class="paper__venue">ICML 2025</div>
+      </article>
+
+      <article class="paper">
+        <a class="paper__title" href="https://arxiv.org/pdf/2409.07072"><strong>Latent Space Interpretation for Stylistic Analysis and Explainable Authorship Attribution</strong></a>
+        <div class="paper__authors">Milad Alshomary, <strong>Narutatsu Ri</strong>, Marianna Apidianaki, Ajay Patel, Smaranda Muresan, Kathleen McKeown</div>
+        <div class="paper__venue">COLING 2025</div>
+      </article>
+
+      <article class="paper paper--selected">
+        <a class="paper__title" href="https://arxiv.org/pdf/2307.08678"><strong>Do Models Explain Themselves? Counterfactual Simulatability of Natural Language Explanations</strong></a>
+        <div class="paper__authors">Yanda Chen, Ruiqi Zhong, <strong>Narutatsu Ri</strong>, Chen Zhao, He He, Jacob Steinhardt, Zhou Yu, Kathleen McKeown</div>
+        <div class="paper__venue">ICML 2024 (<span class="spotlight">Spotlight</span>)</div>
+      </article>
+
+      <article class="paper">
+        <a class="paper__title" href="https://arxiv.org/pdf/2305.12586"><strong>Enhancing Few-shot Text-to-SQL Capabilities of Large Language Models: A Study on Prompt Design Strategies</strong></a>
+        <div class="paper__authors">Linyong Nan, Yilun Zhao, Weijin Zou, <strong>Narutatsu Ri</strong>, Jaesung Tae, Ellen Zhang, Arman Cohan, Dragomir Radev</div>
+        <div class="paper__venue">EMNLP 2023 (Findings)</div>
+      </article>
+
+      <article class="paper">
+        <a class="paper__title" href="https://openreview.net/pdf?id=YZM9g0Mi9a"><strong>The Effect of Model Capacity on the Emergence of In-Context Learning in Transformers</strong></a>
+        <div class="paper__authors">Berkan Ottlik*, <strong>Narutatsu Ri</strong>*, Daniel Hsu, Clayton Sanford</div>
+        <div class="paper__venue">ICLR 2024 (ME-FoMo Workshop)</div>
+      </article>
+
+      <article class="paper">
+        <a class="paper__title" href="https://arxiv.org/pdf/2306.08221"><strong>Contrastive Loss is All You Need to Recover Analogies as Parallel Lines</strong></a>
+        <div class="paper__authors"><strong>Narutatsu Ri</strong>, Fei-Tzin Lee, Nakul Verma</div>
+        <div class="paper__venue">ACL 2023 (RepL4NLP Workshop)</div>
+      </article>
+    </section>
+
+    <section class="section" id="talks">
+      <h2 class="section__title">Talks</h2>
+
+      <div class="talk">
+        <div class="talk__topic"><strong>Do Thinking Tokens Help with Safety?</strong></div>[<a href="data/thinking_tokens_safety_slides.pdf">Slides</a>]
+        <ul class="talk__events">
+          <li>PLI Lunch Series, September 2026. [<a href="https://drive.google.com/file/d/1pJFj72US7ZtnTcs6dbNPn2nTnne2a_-o/view">Recording</a>]</li>
+          <li>ICML AI4GOOD Workshop (Oral), July 2026.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="teaching">
+      <h2 class="section__title">Teaching</h2>
+      <div class="talk">
+        <div class="talk__topic"><strong>Teaching Assistant</strong></div>
+        <ul class="talk__events">
+          <li>Princeton COS 226: Data Structures and Algorithms (Fa2026)</li>
+          <li>Columbia COMS 4774: Unsupervised Learning (Fa2024)</li>
+          <li>Columbia COMS 4771: Machine Learning (Su2022, Fa2022, Sp2023, Sp2024, Sp2025)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="misc">
+      <h2 class="section__title">Miscellaneous</h2>
+      <div class="talk">
+        <ul class="talk__events">
+          <li>[04/2025] <a href="data/rank_centrality.pdf">Scribes</a> and <a href="data/rank_centrality_presentation.pdf">slides</a> on <a href="https://arxiv.org/pdf/1209.1688">Rank Centrality: Ranking from Pair-wise Comparisons </a></li>
+          <li>[05/2023] <a href="data/k_means_survey.pdf">Short report</a> on <i>k</i>-means++</li>
+          <li>[04/2023] <a href="data/neural_tangent_kernels_notes.pdf">Doodles</a> on Neural Tangent Kernels</li>
+          <li>[04/2023] <a href="data/model_selection.pdf">Quick writeup</a> on experiments with Decoder-based Transformers and Model Selection</li>
+          <li>[12/2022] <a href="data/Normalized_Embeddings_and_Linguistic_Regularity.pdf">Writeup</a> on embeddability of word analogies on the <i>n</i>-sphere</li>
+          <li>[07/2022] <a href="data/2022-7-5-ircn_paper_1.pdf">Presentation</a> on <a href="https://www.biorxiv.org/content/10.1101/2022.06.08.495348v1"> Reconstructing the Cascade of Language Processing in the Brain using the Internal Computations of a Transformer-based Language Model</a> at IRCN (University of Tokyo)</li>
+          <li>[06/2022] <a href="data/deep_embedded_clustering.pdf">Quick report</a> on <a href="https://arxiv.org/abs/1511.06335">Deep Embedded Clustering</a></li>
+          <li>[06/2019] <a href="https://www.jstage.jst.go.jp/article/pjsai/JSAI2019/0/JSAI2019_3K4J203/_article/-char/ja/">Short Paper</a> on 文章中の潜在要素を考慮した対話システム</li>
+          <li>[04/2018] <a href="images/robots/13102642_1611791942475943_3945539622257189294_n.jpg">Some</a> <a href="images/robots/IMG_0212.JPG">robots</a> <a href="images/robots/IMG_7258.JPG">I've</a> <a href="images/robots/IMG_8384.JPG">built</a> <a href="images/robots/IMG_9528.jpeg">in</a> the past</li>
+        </ul>
+      </div>
+    </section>
+
     </div>
-    <script>
-        // The only JS Bootstrap was loaded for: toggle the mobile nav.
-        document.querySelector('.navbar-toggler').addEventListener('click', function () {
-            var open = document.getElementById('navbarContent').classList.toggle('show');
-            this.setAttribute('aria-expanded', open);
+  </main>
+
+  <script>
+    function showSelected() {
+      var pub = document.getElementById('publications');
+      var btns = document.querySelectorAll('.paper-toggle__btn');
+      pub.classList.add('show-selected');
+      btns[0].classList.add('paper-toggle__btn--active');
+      btns[1].classList.remove('paper-toggle__btn--active');
+    }
+    function showAll() {
+      var pub = document.getElementById('publications');
+      var btns = document.querySelectorAll('.paper-toggle__btn');
+      pub.classList.remove('show-selected');
+      btns[1].classList.add('paper-toggle__btn--active');
+      btns[0].classList.remove('paper-toggle__btn--active');
+    }
+
+    // Scroll-spy: highlight sidebar nav link for current section
+    (function() {
+      var navLinks = document.querySelectorAll('.sidebar__nav-link');
+      var sections = document.querySelectorAll('.content > .section');
+      if (!sections.length || !navLinks.length) return;
+
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            navLinks.forEach(function(link) {
+              link.classList.remove('sidebar__nav-link--active');
+            });
+            var activeLink = document.querySelector('.sidebar__nav-link[href="#' + entry.target.id + '"]');
+            if (activeLink) activeLink.classList.add('sidebar__nav-link--active');
+          }
         });
-    </script>
-    <script>
-        function showPapers(view) {
-            const isFull = view === 'full';
-            document.querySelectorAll('#papers-list .paper').forEach(function (p) {
-                p.style.display = (isFull || p.dataset.selected === 'true') ? '' : 'none';
-            });
-            document.querySelectorAll('.papers-toggle-btn').forEach(function (btn) {
-                btn.classList.toggle('active', btn.dataset.view === view);
-            });
-        }
+      }, { rootMargin: '-20% 0px -60% 0px' });
 
-        showPapers('selected');
-    </script>
+      sections.forEach(function(section) {
+        observer.observe(section);
+      });
+    })();
+  </script>
 </body>
-
 </html>
