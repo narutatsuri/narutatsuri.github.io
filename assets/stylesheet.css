@@ -411,3 +411,8 @@ img {
     gap: 0;
   }
 }
+
+/* Always reserve room for the scrollbar so pages of different lengths line up. */
+html {
+  overflow-y: scroll;
+}
