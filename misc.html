@@ -1,12 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- Design after yudasong.github.io, based on github.com/jonbarron/jonbarron_website -->
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=index.html#misc">
-  <link rel="canonical" href="https://narutatsuri.github.io/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://narutatsuri.github.io/misc.html">
+  <meta property="og:title" content="Narutatsu Ri">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Narutatsu Ri">
   <title>Narutatsu Ri</title>
+  <link rel="stylesheet" href="assets/stylesheet.css?v=3">
 </head>
+
 <body>
-  <p><a href="index.html#misc">Narutatsu Ri</a></p>
+  <main class="layout">
+
+    <aside class="sidebar">
+      <div class="sidebar__inner">
+        <a href="index.html"><img class="sidebar__photo" id="photo" src="images/profile/coca-cola.jpg" width="160" height="143" alt="Photo of Narutatsu Ri"></a>
+        <script>
+          // Pick a random photo once per visit and keep it while moving between pages.
+          (function () {
+            var photos = ['coca-cola', 'conference', 'monument-valley'];
+            var pick;
+            try { pick = sessionStorage.getItem('photo'); } catch (e) {}
+            if (photos.indexOf(pick) < 0) {
+              pick = photos[Math.floor(Math.random() * photos.length)];
+              try { sessionStorage.setItem('photo', pick); } catch (e) {}
+            }
+            document.getElementById('photo').src = 'images/profile/' + pick + '.jpg';
+          })();
+        </script>
+        <h1 class="sidebar__name"><a href="index.html">Narutatsu Ri</a></h1>
+        <p class="sidebar__email">nr3764 at princeton dot edu</p>
+        <nav class="sidebar__links">
+          <a href="https://scholar.google.com/citations?user=o9t5qYEAAAAJ&hl=en">Google Scholar</a>
+          <a href="data/curriculum_vitae.pdf">CV</a>
+          <a href="https://github.com/narutatsuri">GitHub</a>
+          <a href="https://x.com/narutatsuri">Twitter</a>
+        </nav>
+        <nav class="sidebar__nav">
+          <a href="index.html" class="sidebar__nav-link">About</a>
+          <a href="blog.html" class="sidebar__nav-link">Blogs</a>
+          <a href="talks.html" class="sidebar__nav-link">Talks</a>
+          <a href="teaching.html" class="sidebar__nav-link">Teaching</a>
+          <a href="misc.html" class="sidebar__nav-link sidebar__nav-link--active">Miscellaneous</a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="content">
+
+      <section class="section" id="misc">
+        <h2 class="section__title">Miscellaneous</h2>
+        <div class="talk">
+          <ul class="talk__events">
+            <li>[04/2025] <a href="data/rank_centrality.pdf">Scribes</a> and <a href="data/rank_centrality_presentation.pdf">slides</a> on <a href="https://arxiv.org/pdf/1209.1688">Rank Centrality: Ranking from Pair-wise Comparisons </a></li>
+            <li>[05/2023] <a href="data/k_means_survey.pdf">Short report</a> on <i>k</i>-means++</li>
+            <li>[04/2023] <a href="data/neural_tangent_kernels_notes.pdf">Doodles</a> on Neural Tangent Kernels</li>
+            <li>[04/2023] <a href="data/model_selection.pdf">Quick writeup</a> on experiments with Decoder-based Transformers and Model Selection</li>
+            <li>[12/2022] <a href="data/Normalized_Embeddings_and_Linguistic_Regularity.pdf">Writeup</a> on embeddability of word analogies on the <i>n</i>-sphere</li>
+            <li>[07/2022] <a href="data/2022-7-5-ircn_paper_1.pdf">Presentation</a> on <a href="https://www.biorxiv.org/content/10.1101/2022.06.08.495348v1"> Reconstructing the Cascade of Language Processing in the Brain using the Internal Computations of a Transformer-based Language Model</a> at IRCN (University of Tokyo)</li>
+            <li>[06/2022] <a href="data/deep_embedded_clustering.pdf">Quick report</a> on <a href="https://arxiv.org/abs/1511.06335">Deep Embedded Clustering</a></li>
+            <li>[06/2019] <a href="https://www.jstage.jst.go.jp/article/pjsai/JSAI2019/0/JSAI2019_3K4J203/_article/-char/ja/">Short Paper</a> on 文章中の潜在要素を考慮した対話システム</li>
+            <li>[04/2018] <a href="images/robots/13102642_1611791942475943_3945539622257189294_n.jpg">Some</a> <a href="images/robots/IMG_0212.JPG">robots</a> <a href="images/robots/IMG_7258.JPG">I've</a> <a href="images/robots/IMG_8384.JPG">built</a> <a href="images/robots/IMG_9528.jpeg">in</a> the past</li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+  </main>
 </body>
 </html>

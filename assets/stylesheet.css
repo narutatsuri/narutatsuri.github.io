@@ -371,3 +371,43 @@ img {
 #research li {
   margin-top: 6px;
 }
+
+.sidebar__name a {
+  color: inherit;
+}
+
+/* =========================
+   Dated list (Talks)
+   ========================= */
+.dated-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 9px 0;
+  border-bottom: 1px solid #eee;
+  line-height: 1.5;
+}
+
+.dated-row .date {
+  color: #999;
+  white-space: nowrap;
+}
+
+/* =========================
+   Courses (Teaching)
+   ========================= */
+.course {
+  padding: 12px 0;
+}
+
+.course__role {
+  margin-top: 2px;
+  color: #555;
+}
+
+@media (max-width: 768px) {
+  .dated-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}

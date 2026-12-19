@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Design after yudasong.github.io, based on github.com/jonbarron/jonbarron_website -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://narutatsuri.github.io/talks.html">
+  <meta property="og:title" content="Narutatsu Ri">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Narutatsu Ri">
+  <title>Narutatsu Ri</title>
+  <link rel="stylesheet" href="assets/stylesheet.css?v=3">
+</head>
+
+<body>
+  <main class="layout">
+
+    <aside class="sidebar">
+      <div class="sidebar__inner">
+        <a href="index.html"><img class="sidebar__photo" id="photo" src="images/profile/coca-cola.jpg" width="160" height="143" alt="Photo of Narutatsu Ri"></a>
+        <script>
+          // Pick a random photo once per visit and keep it while moving between pages.
+          (function () {
+            var photos = ['coca-cola', 'conference', 'monument-valley'];
+            var pick;
+            try { pick = sessionStorage.getItem('photo'); } catch (e) {}
+            if (photos.indexOf(pick) < 0) {
+              pick = photos[Math.floor(Math.random() * photos.length)];
+              try { sessionStorage.setItem('photo', pick); } catch (e) {}
+            }
+            document.getElementById('photo').src = 'images/profile/' + pick + '.jpg';
+          })();
+        </script>
+        <h1 class="sidebar__name"><a href="index.html">Narutatsu Ri</a></h1>
+        <p class="sidebar__email">nr3764 at princeton dot edu</p>
+        <nav class="sidebar__links">
+          <a href="https://scholar.google.com/citations?user=o9t5qYEAAAAJ&hl=en">Google Scholar</a>
+          <a href="data/curriculum_vitae.pdf">CV</a>
+          <a href="https://github.com/narutatsuri">GitHub</a>
+          <a href="https://x.com/narutatsuri">Twitter</a>
+        </nav>
+        <nav class="sidebar__nav">
+          <a href="index.html" class="sidebar__nav-link">About</a>
+          <a href="blog.html" class="sidebar__nav-link">Blogs</a>
+          <a href="talks.html" class="sidebar__nav-link sidebar__nav-link--active">Talks</a>
+          <a href="teaching.html" class="sidebar__nav-link">Teaching</a>
+          <a href="misc.html" class="sidebar__nav-link">Miscellaneous</a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="content">
+
+      <section class="section" id="talks">
+        <h2 class="section__title">Talks</h2>
+        <div class="dated-list">
+          <div class="dated-row"><span><a href="https://pli.princeton.edu/">PLI Lunch Series</a>: "Do Thinking Tokens Help with Safety?" [<a href="data/thinking_tokens_safety_slides.pdf">Slides</a>] [<a href="https://drive.google.com/file/d/1pJFj72US7ZtnTcs6dbNPn2nTnne2a_-o/view">Recording</a>]</span><span class="date">September 2026</span></div>
+          <div class="dated-row"><span><a href="https://trustworthy-ai-for-good.github.io/icml-2026.html">ICML 2026 AI4GOOD Workshop</a> (Oral): "Do Thinking Tokens Help with Safety?" [<a href="data/thinking_tokens_safety_slides.pdf">Slides</a>] [<a href="https://slideslive.com/39083849/oral-session-ii">Recording</a>]</span><span class="date">July 2026</span></div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>
